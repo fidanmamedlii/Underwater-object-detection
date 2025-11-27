@@ -1,0 +1,14 @@
+train: C:/Users/LENOVO_/Desktop/underwater_object_detection/train/images
+val: C:/Users/LENOVO_/Desktop/underwater_object_detection/valid/images
+test: C:/Users/LENOVO_/Desktop/underwater_object_detection/test/images
+
+nc: 7
+names: ['Carp', 'Pike', 'Coral', 'White bass', 'Guppy', 'Catfish', 'Angelfish']
+
+roboflow:
+  workspace: g18l5754
+  project: fish4knowledge-dataset
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/g18l5754/fish4knowledge-dataset/dataset/1
+
